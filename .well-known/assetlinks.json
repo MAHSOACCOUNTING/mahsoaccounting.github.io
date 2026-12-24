@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mahsoaccounting.app",
+        "sha256_cert_fingerprints": ["F4:FF:F7:09:88:13:22:18:0A:F8:F1:C4:B9:DC:3D:CE:54:68:5E:1D:71:D0:13:73:32:64:AC:9A:C5:4F:00:87"]
+      }
+    }]
